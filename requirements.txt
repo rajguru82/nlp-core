@@ -1,0 +1,24 @@
+# Web framework
+fastapi==0.110.1
+uvicorn[standard]==0.29.0
+
+# NLP — Transformers
+# Used by: sentiment, classify, MLM (fill-mask), NSP (bert)
+transformers==4.40.1
+torch==2.2.2
+
+# NLP — spaCy (NER)
+# >=3.7.5 required for Python 3.12 pre-built wheels
+spacy>=3.7.5
+# Run after install: python -m spacy download en_core_web_md
+
+# NLP — Sentence Transformers (semantic match & rank)
+sentence-transformers==2.7.0
+
+# NLP — KeyBERT (keyword extraction)
+keybert==0.8.4
+
+# Utilities
+numpy==1.26.4
+pydantic==2.7.0
+python-dotenv==1.0.1
